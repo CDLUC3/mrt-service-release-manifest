@@ -36,7 +36,7 @@ ecs-tagmap:
   mrt-ingest:
     ecs-dev: main
     ecs-ephemeral: main
-    ecs-stg: 2.5.7
+    ecs-stg: 2.5.8
     ecs-prd: 2.5.7
   mrt-store:
     ecs-dev: main
